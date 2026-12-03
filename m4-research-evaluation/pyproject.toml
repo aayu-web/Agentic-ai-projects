@@ -1,0 +1,23 @@
+[project]
+name = "m4-research-evaluation"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "aayu-web", email = "gruttergamer@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "arxiv>=4.1.0",
+    "groq>=1.7.0",
+    "python-dotenv>=1.2.4",
+    "tavily-python>=0.8.5",
+    "wikipedia>=1.4.0",
+]
+
+[project.scripts]
+m4-research-evaluation = "m4_research_evaluation:main"
+
+[build-system]
+requires = ["uv_build>=0.12.20,<0.13.0"]
+build-backend = "uv_build"

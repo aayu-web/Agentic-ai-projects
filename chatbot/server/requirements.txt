@@ -1,0 +1,5 @@
+groq 
+mcp>=1.0,<2.0
+wikipedia-api
+tavily-python 
+python-dotenv 

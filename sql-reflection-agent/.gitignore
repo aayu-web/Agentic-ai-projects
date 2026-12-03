@@ -1,0 +1,4 @@
+.env 
+vemv/
+__pyache__/
+*.pyc

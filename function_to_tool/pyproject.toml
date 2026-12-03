@@ -1,0 +1,23 @@
+[project]
+name = "function-to-tool"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "aayu-web", email = "gruttergamer@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "groq>=1.7.0",
+    "pillow>=13.0.0",
+    "python-dotenv>=1.2.4",
+    "qrcode[pil]>=8.2",
+    "requests>=2.34.2",
+]
+
+[project.scripts]
+function-to-tool = "function_to_tool:main"
+
+[build-system]
+requires = ["uv_build>=0.12.20,<0.13.0"]
+build-backend = "uv_build"
